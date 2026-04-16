@@ -1,0 +1,8 @@
+name = "mock-pyqs"
+compatibility_date = "2024-09-23"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "auth-db"
+database_id = "89b96998-4d5f-46b9-9dce-02a3d6569006"
