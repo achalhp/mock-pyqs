@@ -1,11 +1,11 @@
 
 {
-  "name": "my-auth-app",
+  "name": "mock-pyqs",
   "version": "0.0.1",
   "private": true,
   "scripts": {
     "dev": "wrangler pages dev public --compatibility-date=2024-09-23",
-    "deploy": "wrangler pages deploy public --project-name=my-auth-app",
+    "deploy": "wrangler pages deploy public --project-name=mock-pyqs",
     "db:migrations:apply:local": "wrangler d1 migrations apply auth-db --local",
     "db:migrations:apply:remote": "wrangler d1 migrations apply auth-db --remote"
   },
